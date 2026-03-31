@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+streamlit
+faster-whisper
+jiwer
+python-dotenv
+python-multipart
+gTTS
+numpy
+librosa
+soundfile
